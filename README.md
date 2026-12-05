@@ -177,5 +177,14 @@ streamlit run app.py
 
 ### Confusion Matrices
 ![Confusion Matrices](screenshots/Screenshot%202026-12-05%20155938.png)
+
+## Model Downloads
+
+The Custom CNN model exceeds GitHub's 100 MB file limit and is hosted externally.
+
+- **MobileNetV2:** Available in the repository under `models/mobilenetv2.keras`
+- **Custom CNN:** [Download custom_cnn.keras from Google Drive](https://drive.google.com/file/d/1JYKFhPCV6eZzp5cN-1y1n5I0cu4KNkGu/view?usp=sharing)
+
+To use the Custom CNN model, download the file and place it inside the project's `models/` folder.
 **AeroVision AI — Intelligent Aerial Object Classification**
 
