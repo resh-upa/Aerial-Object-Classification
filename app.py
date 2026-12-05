@@ -206,6 +206,7 @@ if uploaded_file and predict_button:
             img_array = np.expand_dims(img_array, axis=0)
 
             prediction = float(model.predict(img_array, verbose=0)[0][0])
+            st.write("Raw model output:", prediction)
 
             if prediction >= 0.5:
                 label = "Drone"
