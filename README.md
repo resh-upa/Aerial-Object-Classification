@@ -161,6 +161,21 @@ streamlit run app.py
 - Deployment to a cloud platform
 
 ---
+## Project Screenshots
 
+### AeroVision AI – Home Page
+![AeroVision AI Website](screenshots/Screenshot%202026-12-05%20155746.png)
+
+### Bird Classification Prediction
+![Bird Prediction](screenshots/Screenshot%202026-12-05%20155553.png)
+
+### Drone Classification Prediction
+![Drone Prediction](screenshots/Screenshot%202026-12-05%20163219.png)
+
+### Model Performance Dashboard
+![Model Performance Dashboard](screenshots/Screenshot%202026-12-05%20155909.png)
+
+### Confusion Matrices
+![Confusion Matrices](screenshots/Screenshot%202026-12-05%20155938.png)
 **AeroVision AI — Intelligent Aerial Object Classification**
 
